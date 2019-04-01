@@ -2,4 +2,4 @@
 
 ## Ein erstes Image selbst bauen
 
-Erstelle ein Verzeichnis: ``mkdir first-image``
+* Erstelle ein Verzeichnis: ``mkdir first-image``

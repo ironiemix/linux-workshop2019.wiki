@@ -34,4 +34,4 @@ Der gestoppte Container hat automatisch einen Namen bekommen, z.B. crazy_goldfis
 * Führe im Container den Befehl ``/usr/games/fortune | /usr/games/cowsay`` aus
 * Verlasse die Shell mit ``exit`` und halte den Container an ``docker stop crazy_doldfish`` 
 * Starte den Container wieder, öffne eine Shell in den Container und verifiziere, dass er die Daten "behalten" hat, indem du mit der Pfeitaste nach oben überprüfst, dass die bash-History noch vorhanden ist.
-* Verlasse die Shell, stoppe den Container und lösche ihn mit `` docker rm crazy_goldfish``.
+* Verlasse die Shell, stoppe den Container und lösche ihn mit `` docker container rm crazy_goldfish``.

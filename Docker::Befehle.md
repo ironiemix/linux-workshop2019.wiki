@@ -6,3 +6,8 @@
 * ``docker container ls -a`` Listet alle (auch gestoppte) Container auf den Host auf
 * ``docker start container_name`` Startet einen gestoppten container
 * ``docker exec -i -t container_name /bin/bash`` Öffnet eine Shell im laufenden Container mit Namen container_name
+
+## Aufräumen
+
+* ``docker container prune`` Löscht gestoppte Container
+* ``docker image prune`` Löscht ungenutzte Images

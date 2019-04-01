@@ -25,7 +25,7 @@ Der Befehl ``docker run meintest/helloworld echo "Hallo Welt"`` erzeugt einen Co
 * Lasse dir die Images auf deinem System anzeigen: ``docker image ls``
 * Lasse dir alle (auch die gestoppten) Container auf deinem System anzeigen: ``docker container ls -a`` 
 
-## Container starten und in einen Container "reinschauen"
+## Container Lebenszyklus
 
 Der gestoppte Container hat automatisch einen Namen bekommen, z.B. crazy_goldfish. 
 

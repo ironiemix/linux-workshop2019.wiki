@@ -9,4 +9,4 @@
 ```
 From debian:stretch
 ```
-* Erzeuge das Image mit dem Befehl ``docker build meintest/helloworld .``
+* Erzeuge das Image mit dem Befehl ``docker build -t meintest/helloworld .``

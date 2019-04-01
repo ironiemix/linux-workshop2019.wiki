@@ -18,4 +18,8 @@ Mit dem Befehl ``docker image ls`` kann man sich versichern, dass das Image auf 
 
 ## Container erzeugen
 
-Der Befehl ``docker run meintest/helloworld echo "Hallo Welt"`` erzeugt einen Container, führt den übergebenen Befehl aus und zerstört den Container wieder. Das ursprüngliche Image und ein Abbild des Containers bleibt dabei erhalten. 
+Der Befehl ``docker run meintest/helloworld echo "Hallo Welt"`` erzeugt einen Container, führt den übergebenen Befehl aus und zerstört den Container wieder. Das ursprüngliche Image und ein Abbild des Containers bleibt dabei erhalten.
+
+
+* Lasse dir die Images auf deinem System anzeigen: ``docker image ls``
+* Lasse dir alle (auch die gestoppten) Container auf deinem System anzeigen: ``docker container ls -a`` 

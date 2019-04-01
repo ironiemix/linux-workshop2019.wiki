@@ -36,3 +36,7 @@ Der gestoppte Container hat automatisch einen Namen bekommen, z.B. crazy_goldfis
 * Starte den Container wieder, öffne eine Shell in den Container und verifiziere, dass er die Daten "behalten" hat, indem du mit der Pfeitaste nach oben überprüfst, dass die bash-History noch vorhanden ist.
 * Verlasse die Shell, stoppe den Container und lösche ihn mit `` docker container rm crazy_goldfish``.
 * Erzeuge aus deinem Image einen neuen Container (Achtung, neuer Name!), öffne eine Shell in den Container und verifiziere, dass dieser neue Container nichts von den im letzten Container ausgeführten Befehlen weiß.
+
+## Cowsay
+
+Erweitere dein Image wie in den Docker Folien dargestellt um die Funktionalität eines Entrypoint Skripts zum vollwertigen "cowsay" Programm.

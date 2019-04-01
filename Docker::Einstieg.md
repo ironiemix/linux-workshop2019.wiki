@@ -39,4 +39,4 @@ Der gestoppte Container hat automatisch einen Namen bekommen, z.B. crazy_goldfis
 
 ## Cowsay
 
-Erweitere dein Image wie in den Docker Folien dargestellt um die Funktionalität eines Entrypoint Skripts zum vollwertigen "cowsay" Programm.
+Erweitere dein Image wie in den [[Docker Folien dargestellt|https://github.com/ironiemix/linux-workshop2019/blob/master/docker/linux_workshop_docker.pdf]] um die Funktionalität eines Entrypoint Skripts zum vollwertigen "cowsay" Programm.

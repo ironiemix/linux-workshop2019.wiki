@@ -16,10 +16,19 @@ Run apt-get install fortune cowsay
 
 Mit dem Befehl ``docker image ls`` kann man sich versichern, dass das Image auf dem lokalten Host vorhanden ist.
 
+Mit dem Befehl ``docker history image_name`` kann man sich die Dateisystemlayer des Images anzeigen lassen. Schau dir an, wie dein Image enstanden ist.
+
 ## Container erzeugen
 
 Der Befehl ``docker run meintest/helloworld echo "Hallo Welt"`` erzeugt einen Container, führt den übergebenen Befehl aus und zerstört den Container wieder. Das ursprüngliche Image und ein Abbild des Containers bleibt dabei erhalten.
 
-
 * Lasse dir die Images auf deinem System anzeigen: ``docker image ls``
 * Lasse dir alle (auch die gestoppten) Container auf deinem System anzeigen: ``docker container ls -a`` 
+
+## Container starten und in einen Container "reinschauen"
+
+Der gestoppte Container hat automatisch einen Namen bekommen, z.B. crazy_goldfish. 
+
+* Starte den gestoppten Container wieder mit ``docker start crazy_goldfish``
+* Öffne eine Shell in den Container hinein: ``docker exec -i -t crazy_goldfish /bin/bash``
+* Führe im Container den Befehl ``/usr/games/fortune | /usr/games/cowsay`` aus 

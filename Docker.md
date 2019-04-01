@@ -9,4 +9,10 @@
 ```
 From debian:stretch
 ```
-* Erzeuge das Image mit dem Befehl ``docker build -t meintest/helloworld .``
+* Erzeuge das Image mit dem Befehl ``docker build -t meintest/helloworld .``#
+
+Mit dem Befehl ``docker image ls`` kann man sich versichern, dass das Image auf dem lokalten Host vorhanden ist.
+
+## Container erzeugen
+
+Der Befehl ``docker run meintest/helloworld echo "Hallo Welt"`` erzeugt einen Container, führt den übergebenen Befehl aus und zerstört den Container wieder. Das Image bleibt dabei erhalten. 

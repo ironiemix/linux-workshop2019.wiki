@@ -8,6 +8,9 @@
 
 ```
 From debian:stretch
+Run apt-get -y update
+Run apt-get -y dist-upgrade
+Run apt-get install fortune cowsay
 ```
 * Erzeuge das Image mit dem Befehl ``docker build -t meintest/helloworld .``#
 

@@ -2,9 +2,11 @@
 
 ## Ein erstes Image selbst bauen
 
+* Arbeite als root
 * Erstelle ein Verzeichnis: ``mkdir first-image``, ``cd first-image``
-* Erstelle eine Dockerfile: ``vi Dockerfile`` (vi darf durch einen Editor eigener Wahl ersetzt werden). 
+* Erstelle ein Dockerfile: ``vi Dockerfile`` mit einer einzigen Zeile
 
 ```
 From debian:stretch
 ```
+* Erzeuge das Image mit dem Befehl ``docker build meintest/helloworld .``

@@ -1,5 +1,7 @@
 # Daten merken: Volumes
 
+## Ein kleiner Volumezyklus
+
 Erzeuge einen Container mit Webserver.
 
 ```
@@ -7,17 +9,22 @@ docker run -it --name volumetest -v /data debian:stretch /bin/bash
 ```
 Mit diesem Befehl landest du nach dem Containerstart direkt auf der Kommandozeile des Containers. Wechsle im Container ins Verzeichnis ``/data``.
 
-Lege eine Datei an: ``echo "Hallo" >> testdatei.txt``
+* Lege im Container eine Datei an: ``echo "Hallo" >> testdatei.txt``
+* Öffne auf den Docker Host eine zweite Kommandozeile und finde heraus, wo der Speicherplatz des Volumes ist: ``docker inspect -f {{.Mounts}} volumetest``
+* Wechsle auf dem Docker Host in das gefundene Verzeichnis und schau dir den Verzeichnisinhalt an. Du soltest die Datei sehen, die du zuvor im Container erzeugt hast. Lege vom Host aus auch eine Datei an und überprüfe, dass du diese im Container ebenfalls siehst.
+* Verlasse den Container mit ``exit`` und halte ihn an: ``docker stop volumetest``. 
+* Starte den Container erneut (``docker start volumetest``), verbinde dich in den COntainer hinein (``docker exec -it volumetest /bin/bash``)  und überprüfe den Inhalt von ``/data``. 
+* Verlasse den Container wieder und stoppe ihn.
+* Lösche den Container ``docker container rm volumetest``.
+* Erzeuge einen neuen Container mit dem Befehl von ganz oben neu, überprüfe den Inhalt von ``/data``.
+* Lasse dir das Volumeverzeichnis des neuen "volumetest" container anzeigen und mache dir klar, was da geschehen ist. 
+* Überprüfe den Inhalt des ersten Volumeverzeichnisses auf den Docker Host. Die Daten sollten noch da sein.  
 
-Öffne auf den Docker Host eine zweite Kommandozeile und finde heraus, wo der Speicherplatz des Volumes ist: ``docker inspect -f {{.Mounts}} volumetest``
+### Hinweise: 
 
-Wechsle auf dem Docker Host in das gefundene Verzeichnis und schau dir den Verzeichnisinhalt an. Du soltest die Datei sehen, die du zuvor im Container erzeugt hast. Lege vom Host aus auch eine Datei an und überprüfe, dass du diese im Container ebenfalls siehst.
-
-Verlasse den Container mit ``exit`` und halte ihn an: ``docker stop volumetest``. Lösche den Container ``docker container rm volumetest``.
-
-Erzeuge den Container neu.
-
-
+* Wenn man einen Container mit dem Befehl ``docker container rm -v container_name`` löscht, werden seine automatisch erstellten Volumes ebenfalls entfernt.
+* Mit dem Befehl ``docker volumes ls?? kann man sich alle Volumes anzeigen lassen
+* ``docker volume rm ID`` löscht das Volume mit der angegebenen ID 
 
 
 

@@ -34,4 +34,8 @@ Lösche alle Volumes in deinem Docker Host. Halte alle laufenden Container an, L
 * der Container läuft anschließend nicht, weil er kein passendes Entrypoint Skript hat, das im eine Aufgabe gibt. 
   * Überprüfe dass der Container nicht läuft
   * Überprüfe, dass der Container existiert ("rumliegt")
+  * Überprüfe, welche Volumes es nun in deinem System gibt
+* Erzeuge einen weiteren Container mit ``docker run -it --name volumetest --volumes-from mydata debian:stretch /bin/bash``. Dieser erbt nun die Volumes vom Container "mydata".
+  * Überprüfe in einer zweiten Shell auf deinem Dockerthost, welche Volumes es jetzt gibt, wo der neue Container läuft. 
+  * Lege im Container in ``/data`` eine Datei an und verifiziere, dass Sie im Volume-Verzeichnis des Hosts auftaucht.
 

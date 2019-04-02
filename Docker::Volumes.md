@@ -25,7 +25,13 @@ Mit diesem Befehl landest du nach dem Containerstart direkt auf der Kommandozeil
 * Wenn man einen Container mit dem Befehl ``docker container rm -v container_name`` löscht, werden seine automatisch erstellten Volumes ebenfalls entfernt.
 * Mit dem Befehl ``docker volumes ls?? kann man sich alle Volumes anzeigen lassen
 * ``docker volume rm ID`` löscht das Volume mit der angegebenen ID 
-##
 
+## Vorteile eines Datencontainers
 
+Lösche alle Volumes in deinem Docker Host. Halte alle laufenden Container an, Lösche alle gestoppten Container.
+
+* Erzeuge einen Datencontainer: ``docker run  --name mydata -v /data debian:stretch``
+* der Container läuft anschließend nicht, weil er kein passendes Entrypoint Skript hat, das im eine Aufgabe gibt. 
+  * Überprüfe dass der Container nicht laüft
+  * Überprüfe, dass der Container existiert ("rumliegt")
 

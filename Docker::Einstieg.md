@@ -46,4 +46,4 @@ Erweitere dein Image wie in den [[Docker Folien dargestellt|https://github.com/i
 Zu diesem Thema und noch etwas mehr gibt es hier ein paar Videos:
 
 * [[Videos verlinkt mit den behandelten Befehlen im linuxmuster-Wiki|http://www.linuxmuster.net/wiki/anwenderwiki:webapps:docker:grundlagen:start]]
-* https://vimeo.com/channels/1331836
+* [[Vimeo Channel: "Docker zum Kennenlernen"|https://vimeo.com/channels/1331836

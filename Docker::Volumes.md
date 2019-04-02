@@ -32,6 +32,6 @@ Lösche alle Volumes in deinem Docker Host. Halte alle laufenden Container an, L
 
 * Erzeuge einen Datencontainer: ``docker run  --name mydata -v /data debian:stretch``
 * der Container läuft anschließend nicht, weil er kein passendes Entrypoint Skript hat, das im eine Aufgabe gibt. 
-  * Überprüfe dass der Container nicht laüft
+  * Überprüfe dass der Container nicht läuft
   * Überprüfe, dass der Container existiert ("rumliegt")
 

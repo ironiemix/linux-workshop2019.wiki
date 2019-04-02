@@ -5,7 +5,7 @@
 * [[Ansible Dokumentation|https://docs.ansible.com/]]
 * [[Beispiel Vorlagen|https://github.com/ironiemix/linux-workshop2019/tree/master/ansible/examples]] 
 
-## AdHoc: Playbnook ohne Inventory für einen Host
+## AdHoc: Playbook ohne Inventory für einen Host
 
 ```ansible-playbook -i '95.216.213.222,' playbook.yml```
 

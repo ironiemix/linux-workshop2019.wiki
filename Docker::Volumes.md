@@ -20,11 +20,12 @@ Mit diesem Befehl landest du nach dem Containerstart direkt auf der Kommandozeil
 * Lasse dir das Volumeverzeichnis des neuen "volumetest" container anzeigen und mache dir klar, was da geschehen ist. 
 * Überprüfe den Inhalt des ersten Volumeverzeichnisses auf den Docker Host. Die Daten sollten noch da sein.  
 
-### Hinweise: 
+#### Hinweise: 
 
 * Wenn man einen Container mit dem Befehl ``docker container rm -v container_name`` löscht, werden seine automatisch erstellten Volumes ebenfalls entfernt.
 * Mit dem Befehl ``docker volumes ls?? kann man sich alle Volumes anzeigen lassen
 * ``docker volume rm ID`` löscht das Volume mit der angegebenen ID 
+##
 
 
 

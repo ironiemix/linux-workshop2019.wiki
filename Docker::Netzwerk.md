@@ -1,7 +1,5 @@
 # Netzwerk 1x1
 
-# Netzwerk 1x1
-
 Erstelle einen Webserver mit PHP im Container:
 
 
@@ -16,3 +14,4 @@ docker run php:7.3.3-apache -d --name webserver -v /root/docroot:/var/www/html
 * Verbinde dich von deinem Desktoprechner (mit Browser) per SSH mit dem Docker Host und leite den Port 80 der Container-IP auf den Desktoprechner um: ``ssh root@dockerhost -L 8080:<IP-des-Containers>:80``. 
 * Öffne dann auf deinem Desktop Rechner die Adresse ``http://localhost:8080`` im Browser 
 * Du solltest den Inhalt deiner ``index.html`` Datei angezeigt bekommen.
+

@@ -41,9 +41,3 @@ Der gestoppte Container hat automatisch einen Namen bekommen, z.B. crazy_goldfis
 
 Erweitere dein Image wie in den [[Docker Folien dargestellt|https://github.com/ironiemix/linux-workshop2019/blob/master/docker/linux_workshop_docker.pdf]] um die Funktionalität eines Entrypoint Skripts zum vollwertigen "cowsay" Programm.
 
-## Videos
-
-Zu diesem Thema und noch etwas mehr gibt es hier ein paar Videos:
-
-* [[Videos verlinkt mit den behandelten Befehlen im linuxmuster-Wiki|http://www.linuxmuster.net/wiki/anwenderwiki:webapps:docker:grundlagen:start]]
-* [[Vimeo Channel: "Docker zum Kennenlernen"|https://vimeo.com/channels/1331836

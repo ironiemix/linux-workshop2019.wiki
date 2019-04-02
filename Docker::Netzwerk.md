@@ -15,3 +15,4 @@ docker run php:7.3.3-apache -d --name webserver -v /root/docroot:/var/www/html
 * Öffne dann auf deinem Desktop Rechner die Adresse ``http://localhost:8080`` im Browser 
 * Du solltest den Inhalt deiner ``index.html`` Datei angezeigt bekommen.
 
+![SSh Tunnel Schema](https://github.com/ironiemix/linux-workshop2019/blob/master/asset/webserver_ssh_tunnel.png)

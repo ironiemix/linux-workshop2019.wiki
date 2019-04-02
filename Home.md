@@ -4,4 +4,5 @@ Infos, Links und Aufgaben
 
 ## Docker
 
+* [[Ansible für Amateure|Ansible]]
 * [[Docker Einstieg|Docker::Einstieg]]

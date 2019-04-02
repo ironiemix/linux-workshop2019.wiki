@@ -38,5 +38,5 @@ Lösche alle Volumes in deinem Docker Host. Halte alle laufenden Container an, L
 * Erzeuge einen weiteren Container mit ``docker run -it --name volumetest --volumes-from mydata debian:stretch /bin/bash``. Dieser erbt nun die Volumes vom Container "mydata".
   * Überprüfe in einer zweiten Shell auf deinem Dockerthost, welche Volumes es jetzt gibt, wo der neue Container läuft. 
   * Lege im Container in ``/data`` eine Datei an und verifiziere, dass Sie im Volume-Verzeichnis des Hosts auftaucht.
-* Stoppe den Container ``volumetest``. lösche den Container und lege einen neuen Container an ``docker run -it --name volumetest --volumes-from mydata debian:stretch /bin/bash``, der wieder die Volumes von ``mydata`` erbt.
+* Stoppe den Container ``volumetest``. Lösche den Container und lege einen neuen Container an ``docker run -it --name volumetest --volumes-from mydata debian:stretch /bin/bash``, der wieder die Volumes von ``mydata`` erbt. Mache dir klare, dass du mit Hilfe des Datencontainers Daten persistent -- auch über Updates und Neustarts von Containern -- vorhalten kannst, solange du den Datencontainer nicht löschst.
 

@@ -11,3 +11,5 @@ Zum knobeln kann man versuchen, die Parameter entsprechend anzupassen, dass auch
 * Editiere alle Stellen in der Datei ``raumbuchung.inc.php`` die mit einem "FIXME" versehen sind.
 * Starte die App mit dem Befehl ``docker-compose up -d``.
 * Öffne von Desktop aus im Browser die Adresse http://dockerhost:8080. Du solltest das MRBS sehen.
+* Stoppe die App mit dem Befehl ``dockert-compose down``
+* Teste, was sich ändert, wenn du beim Starten die Option ``-d`` weglässt. 

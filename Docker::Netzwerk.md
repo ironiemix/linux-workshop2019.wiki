@@ -19,3 +19,14 @@ docker run php:7.3.3-apache -d --name webserver -v /root/docroot:/var/www/html
 
 ## Ports über den Host freigeben ("expose")
 
+Halte alle Contaner an und lösche die gestoppten container (``docker container prune``)
+
+Erstelle einen Webserver mit PHP im Container und geben den Port 80 des Containers an Port 8080 des Hosts weiter:
+
+
+```
+mkdir /root/docroot
+docker run php:7.3.3-apache -d -p 8080:80 --name webserver -v /root/docroot:/var/www/html
+```
+
+Verbinde dich dann mit dem Browser vom Desktop aus auf den Dockerhost Port 8080: ``http://dockerhost-ip:8080/``. Du solltest den Inhalt deiner ``index.html`` Datei sehen.

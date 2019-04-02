@@ -11,6 +11,6 @@
 * [[Docker Einstieg|02 Docker::Einstieg]]
 * [[Daten speichern mit Volumes|03 Docker::Volumes]]
 * [[Container-Dienste erreichbar machen|04 Docker::Netzwerk]]
-* [[docker-compose|05 Docker::Compose]]
+* [[Container Apps mit "docker-compose"|05 Docker::Compose]]
 * [[Unvollständige Sammlung verwendeter Docker Befehle|06 Docker::Befehle]]
 * [[Sildes|https://github.com/ironiemix/linux-workshop2019/tree/master/docker/slides]]
